@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Name | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <nav>
+                <div class="logo">YourName</div>
+                <ul class="nav-links">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <section id="hero">
+                <div class="hero-content">
+                    <h1 class="fade-in">Hi, I'm <span class="highlight">Your Name</span>.</h1>
+                    <p class="fade-in-delay-1">I'm a [Your Profession, e.g., Web Developer, UI/UX Designer].</p>
+                    <p class="fade-in-delay-2">I create beautiful and functional web experiences.</p>
+                    <a href="#contact" class="cta-button fade-in-delay-3">Get In Touch</a>
+                </div>
+            </section>
+
+            <section id="about" class="section-card">
+                <h2>About Me</h2>
+                <p>Hello! I'm a passionate and creative professional based in [Your City]. I specialize in [Your Specialization, e.g., front-end development with React]. I love solving problems and turning ideas into reality through clean code and intuitive design. When I'm not coding, I enjoy [Your Hobby, e.g., hiking, reading sci-fi novels].</p>
+            </section>
+
+            <section id="projects" class="section-card">
+                <h2>My Projects</h2>
+                <div class="project-grid">
+                    <div class="project-item">
+                        <h3>Project Title 1</h3>
+                        <p>A brief description of your project. What problem does it solve? What technologies did you use?</p>
+                        <a href="#" target="_blank">View Project &rarr;</a>
+                    </div>
+                    <div class="project-item">
+                        <h3>Project Title 2</h3>
+                        <p>A brief description of your project. What problem does it solve? What technologies did you use?</p>
+                        <a href="#" target="_blank">View Project &rarr;</a>
+                    </div>
+                     <div class="project-item">
+                        <h3>Project Title 3</h3>
+                        <p>A brief description of your project. What problem does it solve? What technologies did you use?</p>
+                        <a href="#" target="_blank">View Project &rarr;</a>
+                    </div>
+                </div>
+            </section>
+
+            <section id="contact" class="section-card">
+                <h2>Contact Me</h2>
+                <p>Feel free to reach out! I'm always open to discussing new projects, creative ideas, or opportunities to be part of an amazing team.</p>
+                <p><strong>Email:</strong> <a href="mailto:your.email@example.com">your.email@example.com</a></p>
+                <div class="social-links">
+                    <a href="YOUR_GITHUB_LINK_HERE" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="YOUR_LINKEDIN_LINK_HERE" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2025 Your Name. All Rights Reserved.</p>
+        </footer>
+    </div>
+
+    <script>
+        // This script adds the "visible" class to sections when they scroll into view
+        document.addEventListener('DOMContentLoaded', function() {
+            const observer = new IntersectionObserver(entries => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                    }
+                });
+            }, { threshold: 0.1 });
+
+            document.querySelectorAll('.section-card').forEach(card => {
+                observer.observe(card);
+            });
+        });
+    </script>
+</body>
+</html>
